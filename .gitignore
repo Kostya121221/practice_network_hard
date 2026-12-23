@@ -1,0 +1,6 @@
+/build/
+__pycache__/
+*.db
+*.db.tmp.*
+token.txt
+tokens.txt
